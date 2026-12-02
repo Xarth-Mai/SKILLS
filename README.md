@@ -4,6 +4,7 @@
 
 ## 自建 Skills
 
+- [codex-cleanup](./codex-cleanup)：排查本地 Codex 占用，按保留范围清理会话、产物和旧运行包，回收 SQLite 空间
 - [grill-me](./grill-me)：通过连续追问澄清目标、约束、隐含假设与替代方案，并在 Plan mode 自动启用。
 - [prompt-engineering](./prompt-engineering)：以正向行为设计和真实效果为核心，创建、审查、改进、迁移与评估 Prompt、Context 和 Agent 指令。
 - [product-design-engineering](./product-design-engineering)：从用户价值和商业目标出发，主动判断产品机会，完成专业 UX/UI、交互和工程实现，并以真实行为及结果验证；保持小任务精简、重大决策深入，替代原 `design-engineering`
